@@ -1,117 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-labelledby="st-title st-desc">
-  <title id="st-title">Syllabus Tracker — progress tracking with streaks and charts</title>
-  <desc id="st-desc">Syllabus Tracker project cover card, linked to the live demo.</desc>
-
-  <defs>
-    <linearGradient id="st-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#09090F"/>
-      <stop offset="0.55" stop-color="#0E0E17"/>
-      <stop offset="1" stop-color="#151024"/>
-    </linearGradient>
-    <radialGradient id="st-glow-a" cx="0.82" cy="0.2" r="0.75">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
-      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="st-glow-b" cx="0" cy="1" r="0.6">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="st-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
-    </linearGradient>
-    <linearGradient id="st-panel" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#17131F"/>
-      <stop offset="1" stop-color="#0E0C15"/>
-    </linearGradient>
-    <pattern id="st-grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <clipPath id="st-clip">
-      <rect width="720" height="280" rx="22"/>
-    </clipPath>
-  </defs>
-
-  <style>
-    .st-eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.6px; fill: #C4B5FD; }
-    .st-title { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; letter-spacing: -1.4px; fill: #F8FAFC; }
-    .st-tagline { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 500; fill: #C4B5FD; }
-    .st-cta { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0B0B12; }
-    .st-url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 9px; fill: #A1A1AA; }
-    .st-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 8.5px; font-weight: 700; letter-spacing: 1.2px; fill: #938CAB; }
-    .st-streak { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #F4F1FF; }
-    .st-micro { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 7.5px; font-weight: 700; letter-spacing: 1px; fill: #7F7897; }
-  </style>
-
-  <g clip-path="url(#st-clip)">
-    <rect width="720" height="280" fill="url(#st-bg)"/>
-    <rect width="720" height="280" fill="url(#st-grid)"/>
-    <rect width="720" height="280" fill="url(#st-glow-a)"/>
-    <rect width="720" height="280" fill="url(#st-glow-b)"/>
-  </g>
-  <rect x="0.75" y="0.75" width="718.5" height="278.5" rx="21.25" fill="none" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.5"/>
-
-  <rect x="44" y="40" width="198" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.38"/>
-  <text class="st-eyebrow" x="58" y="57">03 · LEARNING PROGRESS</text>
-
-  <text class="st-title" x="44" y="116">Syllabus Tracker</text>
-  <text class="st-tagline" x="44" y="148">Progress tracking with</text>
-  <text class="st-tagline" x="44" y="171">streaks and charts.</text>
-
-  <rect x="44" y="200" width="150" height="40" rx="20" fill="url(#st-accent)"/>
-  <text class="st-cta" x="64" y="225">Live demo</text>
-  <path d="M152 220h14m-5-5 5 5-5 5" fill="none" stroke="#0B0B12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="392" y="40" width="296" height="200" rx="18" fill="url(#st-panel)" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1.2"/>
-  <circle cx="410" cy="55" r="3.5" fill="#3E3852"/>
-  <circle cx="422" cy="55" r="3.5" fill="#4C4468"/>
-  <circle cx="434" cy="55" r="3.5" fill="#8B5CF6"/>
-  <rect x="448" y="46" width="190" height="18" rx="9" fill="#1E1A2D"/>
-  <text class="st-url" x="461" y="58">syllabus-tracker-beta.vercel.app</text>
-  <line x1="392" y1="70" x2="688" y2="70" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
-
-  <rect x="408" y="84" width="136" height="140" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
-  <text class="st-label" x="420" y="104">SYLLABUS</text>
-
-  <circle cx="428" cy="124" r="6" fill="#8B5CF6"/>
-  <path d="M-3 0l2.1 2.1 4-4.2" transform="translate(428 124)" fill="none" stroke="#0B0B12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="441" y="121.5" width="62" height="5" rx="2.5" fill="#B5A4E8"/>
-
-  <circle cx="428" cy="143" r="6" fill="#8B5CF6"/>
-  <path d="M-3 0l2.1 2.1 4-4.2" transform="translate(428 143)" fill="none" stroke="#0B0B12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="441" y="140.5" width="46" height="5" rx="2.5" fill="#B5A4E8"/>
-
-  <rect x="416" y="151.5" width="120" height="21" rx="7" fill="#8B5CF6" fill-opacity="0.1"/>
-  <circle cx="428" cy="162" r="6" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-opacity="0.8" stroke-width="1.2"/>
-  <rect x="441" y="159.5" width="68" height="5" rx="2.5" fill="#C4B5FD"/>
-
-  <circle cx="428" cy="181" r="6" fill="none" stroke="#4A4560" stroke-width="1.4"/>
-  <rect x="441" y="178.5" width="40" height="5" rx="2.5" fill="#3B3550"/>
-
-  <text class="st-micro" x="420" y="198">PROGRESS</text>
-  <rect x="420" y="204" width="112" height="5" rx="2.5" fill="#241F36"/>
-  <rect x="420" y="204" width="76" height="5" rx="2.5" fill="url(#st-accent)"/>
-
-  <rect x="556" y="84" width="116" height="64" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
-  <circle cx="577" cy="116" r="12" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1"/>
-  <path d="M0 -8C2.5 -4.5 5 -2 5 1.5A5 5 0 0 1 -5 1.5C-5 -0.5 -4 -2 -2.6 -3.8C-2.2 -2.5 -1.6 -1.7 -1 -1.2C-0.9 -3.5 -0.6 -6 0 -8Z" transform="translate(577 116)" fill="url(#st-accent)"/>
-  <text class="st-streak" x="596" y="112">Streak</text>
-  <circle cx="599" cy="123" r="2" fill="#A78BFA"/>
-  <circle cx="605.4" cy="123" r="2" fill="#A78BFA"/>
-  <circle cx="611.8" cy="123" r="2" fill="#A78BFA"/>
-  <circle cx="618.2" cy="123" r="2" fill="#A78BFA"/>
-  <circle cx="624.6" cy="123" r="2" fill="#A78BFA"/>
-  <circle cx="631" cy="123" r="2" fill="#322C4B"/>
-  <circle cx="637.4" cy="123" r="2" fill="#322C4B"/>
-
-  <rect x="556" y="160" width="116" height="64" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
-  <text class="st-label" x="568" y="175">CHARTS</text>
-  <line x1="568" y1="196" x2="660" y2="196" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
-  <rect x="573.5" y="204" width="9" height="9" rx="2.5" fill="#3A3357"/>
-  <rect x="588" y="198" width="9" height="15" rx="2.5" fill="#4D4180"/>
-  <rect x="602.5" y="206" width="9" height="7" rx="2.5" fill="#3A3357"/>
-  <rect x="617" y="192" width="9" height="21" rx="2.5" fill="#6A57B5"/>
-  <rect x="631.5" y="200" width="9" height="13" rx="2.5" fill="#4D4180"/>
-  <rect x="646" y="187" width="9" height="26" rx="2.5" fill="url(#st-accent)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
+  <title id="title">Syllabus Tracker — study planning and progress</title>
+  <desc id="desc">Syllabus hierarchy, completion status, streak, and progress charts.</desc>
+  <rect width="720" height="280" fill="#151513"/>
+  <rect x="28" y="28" width="664" height="224" rx="18" fill="#1D1D19" stroke="#38382F"/>
+  <text x="58" y="68" fill="#C66A45" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2">04 / STUDY PROGRESS</text>
+  <text x="58" y="112" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">Syllabus Tracker</text>
+  <text x="58" y="144" fill="#C9C4B7" font-family="system-ui, sans-serif" font-size="16">From syllabus to measurable progress.</text>
+  <rect x="58" y="174" width="154" height="32" rx="16" fill="#C66A45"/>
+  <text x="78" y="195" fill="#FFF8F0" font-family="system-ui, sans-serif" font-size="13" font-weight="800">LIVE DEMO</text>
+  <rect x="270" y="58" width="390" height="166" rx="12" fill="#25251F"/>
+  <rect x="270" y="58" width="390" height="36" rx="12" fill="#30302A"/>
+  <text x="292" y="80" fill="#99978C" font-family="ui-monospace, monospace" font-size="9">SYLLABUS / MERN STACK</text>
+  <rect x="292" y="112" width="166" height="92" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
+  <circle cx="312" cy="134" r="6" fill="#B9C88A"/><rect x="326" y="130" width="98" height="6" rx="3" fill="#77786B"/>
+  <circle cx="312" cy="156" r="6" fill="#C66A45"/><rect x="326" y="152" width="72" height="6" rx="3" fill="#77786B"/>
+  <circle cx="312" cy="178" r="6" fill="none" stroke="#77786B" stroke-width="2"/><rect x="326" y="174" width="88" height="6" rx="3" fill="#77786B"/>
+  <rect x="474" y="112" width="164" height="42" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
+  <text x="490" y="137" fill="#F4F0E6" font-family="system-ui, sans-serif" font-size="12" font-weight="800">STREAK  ·  12 DAYS</text>
+  <rect x="474" y="162" width="164" height="42" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
+  <rect x="490" y="174" width="12" height="18" fill="#77786B"/>
+  <rect x="510" y="168" width="12" height="24" fill="#77786B"/>
+  <rect x="530" y="176" width="12" height="16" fill="#B9C88A"/>
+  <rect x="550" y="162" width="12" height="30" fill="#C66A45"/>
+  <rect x="570" y="170" width="12" height="22" fill="#77786B"/>
+  <rect x="590" y="156" width="12" height="36" fill="#C66A45"/>
+  <line x1="486" y1="192" x2="628" y2="192" stroke="#77786B" stroke-width="2"/>
 </svg>

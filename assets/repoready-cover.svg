@@ -1,110 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-labelledby="rr-title rr-desc">
-  <title id="rr-title">RepoReady — AI interview prep from your GitHub repo</title>
-  <desc id="rr-desc">RepoReady project cover card, linked to the live demo.</desc>
-
-  <defs>
-    <linearGradient id="rr-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#09090F"/>
-      <stop offset="0.55" stop-color="#0E0E17"/>
-      <stop offset="1" stop-color="#151024"/>
-    </linearGradient>
-    <radialGradient id="rr-glow-a" cx="0.82" cy="0.2" r="0.75">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
-      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="rr-glow-b" cx="0" cy="1" r="0.6">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="rr-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
-    </linearGradient>
-    <linearGradient id="rr-panel" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#17131F"/>
-      <stop offset="1" stop-color="#0E0C15"/>
-    </linearGradient>
-    <pattern id="rr-grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <clipPath id="rr-clip">
-      <rect width="720" height="280" rx="22"/>
-    </clipPath>
-  </defs>
-
-  <style>
-    .rr-eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.6px; fill: #C4B5FD; }
-    .rr-title { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; letter-spacing: -1.4px; fill: #F8FAFC; }
-    .rr-tagline { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 500; fill: #C4B5FD; }
-    .rr-cta { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0B0B12; }
-    .rr-url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 9px; fill: #A1A1AA; }
-    .rr-repo { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #F4F1FF; }
-    .rr-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 8.5px; fill: #C4B5FD; }
-    .rr-q { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 800; text-anchor: middle; }
-  </style>
-
-  <g clip-path="url(#rr-clip)">
-    <rect width="720" height="280" fill="url(#rr-bg)"/>
-    <rect width="720" height="280" fill="url(#rr-grid)"/>
-    <rect width="720" height="280" fill="url(#rr-glow-a)"/>
-    <rect width="720" height="280" fill="url(#rr-glow-b)"/>
-  </g>
-  <rect x="0.75" y="0.75" width="718.5" height="278.5" rx="21.25" fill="none" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.5"/>
-
-  <rect x="44" y="40" width="206" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.38"/>
-  <text class="rr-eyebrow" x="58" y="57">01 · AI INTERVIEW PREP</text>
-
-  <text class="rr-title" x="44" y="116">RepoReady</text>
-  <text class="rr-tagline" x="44" y="148">AI interview prep from</text>
-  <text class="rr-tagline" x="44" y="171">your GitHub repo.</text>
-
-  <rect x="44" y="200" width="150" height="40" rx="20" fill="url(#rr-accent)"/>
-  <text class="rr-cta" x="64" y="225">Live demo</text>
-  <path d="M152 220h14m-5-5 5 5-5 5" fill="none" stroke="#0B0B12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="392" y="40" width="296" height="200" rx="18" fill="url(#rr-panel)" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1.2"/>
-  <circle cx="410" cy="55" r="3.5" fill="#3E3852"/>
-  <circle cx="422" cy="55" r="3.5" fill="#4C4468"/>
-  <circle cx="434" cy="55" r="3.5" fill="#8B5CF6"/>
-  <rect x="448" y="46" width="156" height="18" rx="9" fill="#1E1A2D"/>
-  <text class="rr-url" x="461" y="58">repoready-beryl.vercel.app</text>
-  <line x1="392" y1="70" x2="688" y2="70" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
-
-  <rect x="408" y="84" width="116" height="140" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
-  <path d="M421 100.5a2 2 0 0 1 2-2h4l2 2.2h7a2 2 0 0 1 2 2V112a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-11.5z" fill="#8B5CF6" fill-opacity="0.22" stroke="#A78BFA" stroke-width="1.3" stroke-linejoin="round"/>
-  <text class="rr-repo" x="446" y="109">your-repo</text>
-  <rect x="420" y="120" width="42" height="17" rx="8.5" fill="#1C1730" stroke="#352C52" stroke-width="1"/>
-  <circle cx="428" cy="128.5" r="1.8" fill="#A78BFA"/>
-  <text class="rr-mono" x="434" y="131.5">main</text>
-
-  <rect x="416" y="177" width="100" height="16" rx="6" fill="#8B5CF6" fill-opacity="0.12"/>
-  <circle cx="423" cy="151" r="2.5" fill="#5D5480"/>
-  <rect x="432" y="148.5" width="54" height="5" rx="2.5" fill="#3B3550"/>
-  <circle cx="423" cy="168" r="2.5" fill="#5D5480"/>
-  <rect x="432" y="165.5" width="40" height="5" rx="2.5" fill="#3B3550"/>
-  <circle cx="423" cy="185" r="2.5" fill="#A78BFA"/>
-  <rect x="432" y="182.5" width="60" height="5" rx="2.5" fill="#A78BFA"/>
-  <circle cx="423" cy="202" r="2.5" fill="#5D5480"/>
-  <rect x="432" y="199.5" width="34" height="5" rx="2.5" fill="#3B3550"/>
-
-  <path d="M524 154 C538 154 538 116 552 116" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 5" stroke-linecap="round"/>
-  <path d="M524 154 C538 154 538 192 552 192" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 5" stroke-linecap="round"/>
-  <circle cx="524" cy="154" r="3" fill="#A78BFA"/>
-
-  <rect x="552" y="84" width="120" height="64" rx="12" fill="#151222" stroke="#332A4E" stroke-width="1"/>
-  <circle cx="576" cy="116" r="13" fill="url(#rr-accent)"/>
-  <text class="rr-q" x="576" y="120.5" fill="#0B0B12">?</text>
-  <rect x="598" y="104" width="56" height="6" rx="3" fill="#D8CCFF" fill-opacity="0.85"/>
-  <rect x="598" y="118" width="40" height="5" rx="2.5" fill="#6F5AA8"/>
-  <rect x="598" y="128" width="46" height="4" rx="2" fill="#3B3550"/>
-
-  <rect x="552" y="160" width="120" height="64" rx="12" fill="#151222" stroke="#332A4E" stroke-width="1"/>
-  <circle cx="576" cy="192" r="13" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text class="rr-q" x="576" y="196.5" fill="#C4B5FD">?</text>
-  <rect x="598" y="180" width="48" height="6" rx="3" fill="#D8CCFF" fill-opacity="0.8"/>
-  <rect x="598" y="194" width="34" height="5" rx="2.5" fill="#6F5AA8"/>
-  <rect x="598" y="204" width="42" height="4" rx="2" fill="#3B3550"/>
-
-  <path d="M657 149.2l1.3 3.5 3.5 1.3-3.5 1.3-1.3 3.5-1.3-3.5-3.5-1.3 3.5-1.3z" fill="#C4B5FD" fill-opacity="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
+  <title id="title">RepoReady — GitHub repository interview preparation</title>
+  <desc id="desc">Repository analysis, architecture X-Ray, mock interview, and preparation planning.</desc>
+  <rect width="720" height="280" fill="#151513"/>
+  <rect x="28" y="28" width="664" height="224" rx="18" fill="#1D1D19" stroke="#38382F"/>
+  <text x="58" y="68" fill="#C66A45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">01 / FLAGSHIP PROJECT</text>
+  <text x="58" y="112" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700">RepoReady</text>
+  <text x="58" y="144" fill="#C9C4B7" font-family="system-ui, sans-serif" font-size="16">Know your code before you defend it.</text>
+  <rect x="58" y="174" width="154" height="32" rx="16" fill="#C66A45"/>
+  <text x="78" y="195" fill="#FFF8F0" font-family="system-ui, sans-serif" font-size="13" font-weight="800">LIVE DEMO</text>
+  <rect x="270" y="58" width="390" height="166" rx="12" fill="#25251F"/>
+  <rect x="270" y="58" width="390" height="36" rx="12" fill="#30302A"/>
+  <circle cx="292" cy="76" r="4" fill="#C66A45"/><circle cx="306" cy="76" r="4" fill="#8B8A7D"/><circle cx="320" cy="76" r="4" fill="#56564E"/>
+  <text x="342" y="80" fill="#99978C" font-family="ui-monospace, monospace" font-size="9">github.com / repository</text>
+  <rect x="292" y="112" width="112" height="90" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
+  <text x="306" y="134" fill="#B9C88A" font-family="ui-monospace, monospace" font-size="9">SOURCE MAP</text>
+  <path d="M306 150h68M306 160h48M306 170h60M306 180h38" stroke="#77786B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M404 148h46M450 148h62M450 148v30M404 178h108" fill="none" stroke="#C66A45" stroke-width="2" stroke-dasharray="4 5"/>
+  <rect x="520" y="112" width="118" height="90" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
+  <text x="536" y="134" fill="#B9C88A" font-family="ui-monospace, monospace" font-size="9">READINESS</text>
+  <circle cx="579" cy="170" r="27" fill="none" stroke="#3E3E35" stroke-width="7"/>
+  <path d="M579 143a27 27 0 1 1-22 43" fill="none" stroke="#C66A45" stroke-width="7" stroke-linecap="round"/>
+  <text x="565" y="175" fill="#F4F0E6" font-family="system-ui, sans-serif" font-size="15" font-weight="800">82</text>
 </svg>

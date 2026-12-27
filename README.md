@@ -1,84 +1,141 @@
-<div align="center">
+# Ankit Jha
 
-<a href="https://ankit-portfolio-puce.vercel.app/">
-  <img src="assets/portrait-banner.gif" alt="Animated banner: Ankit Jha's portrait dithered in violet and lavender, with a soft circle showing the real photo colours drifting across it, and 'Ankit Jha — Frontend Developer · React · MERN' typed out on the right." width="900" />
-</a>
+**Frontend & Full Stack Developer**
 
-<h1>Ankit Jha</h1>
+I build modern web applications, interactive interfaces, and practical software products with React and the MERN stack. My work sits at the intersection of clean implementation, thoughtful interaction design, and useful real-world functionality.
 
-<p><b>Frontend Developer · React · MERN</b></p>
+[Portfolio](https://ankit-portfolio-puce.vercel.app/) · [GitHub](https://github.com/Ankitjha9732) · [LinkedIn](https://www.linkedin.com/in/ankitjhaa/)
 
-<p>
-Web Development Intern (MERN) at <b>Matrytech Solutions, Gurugram</b><br />
-Final-year B.Tech CSE (AI &amp; ML) &nbsp;·&nbsp; Open to full-stack developer roles
-</p>
+---
 
-</div>
+## Selected work
 
-## Featured Projects
+### 01 / RepoReady
+
+**AI-assisted repository understanding and interview preparation**
+
+RepoReady turns a GitHub repository into a practical study workspace. It connects with GitHub, analyzes repository structure and source code, maps the technology stack and architecture, identifies knowledge gaps, and creates repository-specific interview preparation material.
 
 <a href="https://repoready-beryl.vercel.app">
-  <img src="assets/repoready-cover.svg" alt="RepoReady — AI interview prep from your GitHub repo. Opens the live demo." width="100%" />
+  <img src="assets/repoready-cover.svg" alt="RepoReady AI repository understanding and interview preparation platform" width="100%" />
 </a>
 
-**RepoReady** — AI interview prep from your GitHub repo.
+**Built around**
 
-[![RepoReady live demo](https://img.shields.io/badge/Live_demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://repoready-beryl.vercel.app) [![RepoReady code](https://img.shields.io/badge/Code-3F3F46?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitjha9732/REPOREADY)
+`GitHub OAuth` `Repository analysis` `Architecture X-Ray` `Knowledge gaps` `Project defense` `Mock interviews` `Preparation plans`
+
+**Stack**
+
+`React 19` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Gemini` `Groq` `OpenAI`
+
+[Live demo](https://repoready-beryl.vercel.app) · [Source code](https://github.com/Ankitjha9732/REPOREADY)
+
+---
+
+### 02 / EnglishSathi
+
+**A local-first reader and English learning workspace**
+
+EnglishSathi combines document reading with translation, vocabulary practice, and communication exercises. It supports TXT and text-based PDF uploads, automatic English–Hindi translation, saved words and flashcards, speaking and writing practice, quizzes, and conversation roleplay.
+
+<a href="https://github.com/Ankitjha9732/English-Sathi">
+  <img src="assets/english-sathi-cover.svg" alt="EnglishSathi local-first English reader and learning workspace" width="100%" />
+</a>
+
+**Built around**
+
+`Book & PDF reader` `English–Hindi translation` `Vocabulary` `Flashcards` `Spaced repetition` `Speaking practice` `Writing feedback`
+
+**Stack**
+
+`Next.js` `TypeScript` `Tailwind CSS` `FastAPI` `Python` `SQLite` `Google Translation` `OpenAI / Anthropic`
+
+[Source code](https://github.com/Ankitjha9732/English-Sathi)
+
+*Local application: no hosted demo.*
+
+---
+
+### 03 / KashiED
+
+**Education platform for curriculum, upskilling, and school enquiries**
+
+KashiED is a frontend-first education platform focused on IGCSE and IB curriculum preparation, skill courses, student dashboards, and school enquiries. The repository currently presents the product experience and interface; its backend is planned for a later phase.
 
 <a href="https://kashied-frontend.vercel.app/">
-  <img src="assets/kashied-cover.svg" alt="KashiED — frontend demo of an education platform for IGCSE/IB, skill courses, and school enquiries. Opens the live demo." width="100%" />
+  <img src="assets/kashied-cover.svg" alt="KashiED education platform frontend" width="100%" />
 </a>
 
-**KashiED** — Frontend demo of an education platform: IGCSE/IB, skill courses, and school enquiries.
+**Stack**
 
-[![KashiED live demo](https://img.shields.io/badge/Live_demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://kashied-frontend.vercel.app/)
+`React` `TypeScript` `Vite` `React Router` `Tailwind CSS` `Framer Motion` `React Hook Form`
+
+[Live demo](https://kashied-frontend.vercel.app/) · [Source code](https://github.com/Ankitjha9732/KashiED)
+
+*Frontend product demo.*
+
+---
+
+### 04 / Syllabus Tracker
+
+**A MERN study planner for turning a syllabus into measurable progress**
+
+Syllabus Tracker helps students organize modules, topics, and subtopics across learning paths. It includes status tracking, custom content and notes, calculated progress, streaks, an activity heatmap, and dashboard charts.
 
 <a href="https://syllabus-tracker-beta.vercel.app/">
-  <img src="assets/syllabus-tracker-cover.svg" alt="Syllabus Tracker — progress tracking with streaks and charts. Opens the live demo." width="100%" />
+  <img src="assets/syllabus-tracker-cover.svg" alt="Syllabus Tracker study planning and progress dashboard" width="100%" />
 </a>
 
-**Syllabus Tracker** — Progress tracking with streaks and charts.
+**Built around**
 
-[![Syllabus Tracker live demo](https://img.shields.io/badge/Live_demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://syllabus-tracker-beta.vercel.app/) [![Syllabus Tracker code](https://img.shields.io/badge/Code-3F3F46?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitjha9732/SYLLABUS-TRACKER)
+`Learning paths` `Progress tracking` `Custom content` `Notes` `Streaks` `Activity heatmap` `Dashboard charts`
 
-<a href="https://restro-order-new.vercel.app/">
-  <img src="assets/restroorder-cover.svg" alt="RestroOrder — QR table ordering with a real-time admin dashboard. Opens the live demo." width="100%" />
+**Stack**
+
+`React 18` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Recharts`
+
+[Live demo](https://syllabus-tracker-beta.vercel.app/) · [Source code](https://github.com/Ankitjha9732/SYLLABUS-TRACKER)
+
+---
+
+## About
+
+B.Tech CSE (AI & ML) student · Frontend and full-stack development · React and modern JavaScript · Exploring the MERN stack
+
+I learn through real projects, with an interest in creative interfaces, smooth interactions, practical software, and clear code. My current work is focused on understanding systems more deeply rather than only assembling screens.
+
+---
+
+## Technologies
+
+| Frontend | Backend & Data | Tools & Deployment |
+|---|---|---|
+| HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS · Framer Motion | Node.js · Express.js · REST APIs · MongoDB · Mongoose · SQLite | Git · GitHub · VS Code · Postman · Vercel · Render |
+
+**AI development:** Gemini · Groq · OpenAI · GitHub Copilot
+
+---
+
+## Current focus
+
+- Building practical, full-stack web applications
+- Improving backend architecture and data modeling
+- Exploring AI-powered developer products
+- Understanding project structure and codebases
+- Creating polished, accessible user experiences
+
+---
+
+## GitHub activity
+
+<a href="https://github.com/Ankitjha9732">
+  <img src="https://raw.githubusercontent.com/Ankitjha9732/Ankitjha9732/main/github-metrics.svg" alt="GitHub activity and repository metrics" width="100%" />
 </a>
 
-**RestroOrder** — QR table ordering with a real-time admin dashboard.
-
-[![RestroOrder live demo](https://img.shields.io/badge/Live_demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://restro-order-new.vercel.app/) [![RestroOrder code](https://img.shields.io/badge/Code-3F3F46?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitjha9732/restro-order-new)
-
-### More projects
-
-**English Sathi** *(in development)* — Book reader with an English–Hindi translator and learning hub.
-
-[![English Sathi code](https://img.shields.io/badge/Code-3F3F46?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitjha9732/English-Sathi)
-
-## Tech Stack
-
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&perline=7" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite" height="44" />  
-<sub>Framer Motion · React Router · Axios · Recharts</sub>
-
-**Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=3" alt="Node.js, Express, MongoDB" height="44" />  
-<sub>Socket.IO · Mongoose · JWT</sub>
-
-**Tools &amp; Deployment**  
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel&perline=4" alt="Git, GitHub, Postman, Vercel" height="44" />  
-<sub>Render · ESLint · Lighthouse</sub>
-
-## GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/Ankitjha9732"><img src="https://raw.githubusercontent.com/Ankitjha9732/Ankitjha9732/main/github-metrics.svg" alt="Ankit Jha's GitHub metrics — regenerated daily" /></a>
-
-</div>
+---
 
 ## Contact
 
-Open to full-stack developer roles — let's connect.
+[Portfolio](https://ankit-portfolio-puce.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ankitjhaa/) · [GitHub](https://github.com/Ankitjha9732)
 
-<a href="https://ankit-portfolio-puce.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/ankitjhaa/"><img src="https://img.shields.io/badge/LinkedIn-3F3F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://x.com/Ankitjh07"><img src="https://img.shields.io/badge/X-3F3F46?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+Open to frontend and full-stack developer opportunities.

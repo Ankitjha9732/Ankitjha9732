@@ -72,36 +72,71 @@
 
 <h2 align="center">🚀 Top Projects</h2>
 
-<table width="100%">
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🧠 RepoReady</h3>
-      <p>AI interview prep built from your GitHub repo</p>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express">
-      <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
-      <p><a href="https://repoready-beryl.vercel.app">🌐 Live</a> · <a href="https://github.com/Ankitjha9732/REPOREADY">💻 Code</a></p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🎓 KashiED</h3>
-      <p>IB/IGCSE and skill course platform prototype</p>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
-      <p><a href="https://kashied-frontend.vercel.app/">🌐 Live</a> · <a href="https://github.com/Ankitjha9732/KashiED">💻 Code</a></p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>📚 Syllabus&nbsp;Tracker</h3>
-      <p>Track your syllabus progress in one place</p>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
-      <p><a href="https://syllabus-tracker-beta.vercel.app/">🌐 Live</a> · <a href="https://github.com/Ankitjha9732/SYLLABUS-TRACKER">💻 Code</a></p>
-    </td>
-  </tr>
-</table>
+<h3 align="center">🧠 RepoReady</h3>
+<p align="center"><strong>Know your code before you defend it.</strong></p>
+<ul>
+  <li>Analyzes your GitHub repository.</li>
+  <li>Creates project-specific technical interview questions.</li>
+  <li>Supports GitHub sign-in and Gemini, Groq, and OpenAI with provider failover.</li>
+</ul>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_19-000000?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-000000?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/React_Router-000000?style=flat-square&amp;logo=reactrouter&amp;logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/TanStack_Query-000000?style=flat-square&amp;logo=tanstack&amp;logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Framer_Motion-000000?style=flat-square&amp;logo=framer&amp;logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+</p>
+<p align="center">
+  <a href="https://repoready-beryl.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Demo" /></a>
+  &nbsp;
+  <a href="https://github.com/Ankitjha9732/REPOREADY"><img src="https://img.shields.io/badge/Source_Code-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
+</p>
+
+<h3 align="center">🎓 KashiED</h3>
+<p align="center"><strong>Explore international curricula and planned future skills.</strong></p>
+<ul>
+  <li>Choose an IB or IGCSE pathway and browse curriculum course pages.</li>
+  <li>Explore planned skill-course listings and their preview pages.</li>
+  <li>Try frontend-only school enquiry and student contact form prototypes.</li>
+</ul>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/React_Router-000000?style=flat-square&amp;logo=reactrouter&amp;logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Framer_Motion-000000?style=flat-square&amp;logo=framer&amp;logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/React_Hook_Form-000000?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMTUwIj48cmVjdCB4PSIzNiIgeT0iNDMiIHdpZHRoPSI3OCIgaGVpZ2h0PSI3OCIgcng9IjEzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNS41Ii8+PHBhdGggZD0iTTYzIDQ0di0zYTEyIDEyIDAgMCAxIDI0IDB2M2g1djhhNyA3IDAgMCAxLTcgN0g2NWE3IDcgMCAwIDEtNy03di04aDVaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTUyIDc5aDE3bTEyIDBoMTdNNTIgMTAwaDE3bTEyIDBoMTciIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI1LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg%3D%3D&amp;logoColor=white" alt="React Hook Form" />
+</p>
+<p align="center">
+  <a href="https://kashied-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Demo" /></a>
+  &nbsp;
+  <a href="https://github.com/Ankitjha9732/KashiED"><img src="https://img.shields.io/badge/Source_Code-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
+</p>
+
+<h3 align="center">📚 Syllabus Tracker</h3>
+<p align="center"><strong>See what you've covered and what's left.</strong></p>
+<ul>
+  <li>Track topic and subtopic completion.</li>
+  <li>Keep topic-level notes, questions, and problem links.</li>
+  <li>Review overall and section-level progress on the dashboard.</li>
+</ul>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React_Router-000000?style=flat-square&amp;logo=reactrouter&amp;logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Axios-000000?style=flat-square&amp;logo=axios&amp;logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/Framer_Motion-000000?style=flat-square&amp;logo=framer&amp;logoColor=white" alt="Framer Motion" />
+</p>
+<p align="center">
+  <a href="https://syllabus-tracker-beta.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Demo" /></a>
+  &nbsp;
+  <a href="https://github.com/Ankitjha9732/SYLLABUS-TRACKER"><img src="https://img.shields.io/badge/Source_Code-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
+</p>
 
 ---
 

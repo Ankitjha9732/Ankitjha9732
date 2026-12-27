@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-labelledby="ro-title ro-desc">
+  <title id="ro-title">RestroOrder — QR table ordering with a real-time admin dashboard</title>
+  <desc id="ro-desc">RestroOrder project cover card, linked to the live demo.</desc>
+
+  <defs>
+    <linearGradient id="ro-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090F"/>
+      <stop offset="0.55" stop-color="#0E0E17"/>
+      <stop offset="1" stop-color="#151024"/>
+    </linearGradient>
+    <radialGradient id="ro-glow-a" cx="0.82" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ro-glow-b" cx="0" cy="1" r="0.6">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ro-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="ro-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17131F"/>
+      <stop offset="1" stop-color="#0E0C15"/>
+    </linearGradient>
+    <pattern id="ro-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="ro-clip">
+      <rect width="720" height="280" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .ro-eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.6px; fill: #C4B5FD; }
+    .ro-title { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; letter-spacing: -1.4px; fill: #F8FAFC; }
+    .ro-tagline { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 500; fill: #C4B5FD; }
+    .ro-cta { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0B0B12; }
+    .ro-url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 9px; fill: #A1A1AA; }
+    .ro-label { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #F4F1FF; }
+    .ro-sub { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 8.5px; fill: #8F88A6; }
+  </style>
+
+  <g clip-path="url(#ro-clip)">
+    <rect width="720" height="280" fill="url(#ro-bg)"/>
+    <rect width="720" height="280" fill="url(#ro-grid)"/>
+    <rect width="720" height="280" fill="url(#ro-glow-a)"/>
+    <rect width="720" height="280" fill="url(#ro-glow-b)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="718.5" height="278.5" rx="21.25" fill="none" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <rect x="44" y="40" width="198" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.38"/>
+  <text class="ro-eyebrow" x="58" y="57">04 · QR TABLE ORDERING</text>
+
+  <text class="ro-title" x="44" y="116">RestroOrder</text>
+  <text class="ro-tagline" x="44" y="148">QR table ordering with a</text>
+  <text class="ro-tagline" x="44" y="171">real-time admin dashboard.</text>
+
+  <rect x="44" y="200" width="150" height="40" rx="20" fill="url(#ro-accent)"/>
+  <text class="ro-cta" x="64" y="225">Live demo</text>
+  <path d="M152 220h14m-5-5 5 5-5 5" fill="none" stroke="#0B0B12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="392" y="40" width="296" height="200" rx="18" fill="url(#ro-panel)" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1.2"/>
+  <circle cx="410" cy="55" r="3.5" fill="#3E3852"/>
+  <circle cx="422" cy="55" r="3.5" fill="#4C4468"/>
+  <circle cx="434" cy="55" r="3.5" fill="#8B5CF6"/>
+  <rect x="448" y="46" width="166" height="18" rx="9" fill="#1E1A2D"/>
+  <text class="ro-url" x="461" y="58">restro-order-new.vercel.app</text>
+  <line x1="392" y1="70" x2="688" y2="70" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+  <rect x="408" y="84" width="92" height="140" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
+  <rect x="424" y="98" width="60" height="60" rx="8" fill="#F7F5FF"/>
+  <g transform="translate(432.3 106.3)" fill="#171320">
+    <rect x="0" y="0" width="5" height="5" rx="1.2"/>
+    <rect x="6.4" y="0" width="5" height="5" rx="1.2"/>
+    <rect x="12.8" y="0" width="5" height="5" rx="1.2"/>
+    <rect x="25.6" y="0" width="5" height="5" rx="1.2"/>
+    <rect x="32" y="0" width="5" height="5" rx="1.2"/>
+    <rect x="38.4" y="0" width="5" height="5" rx="1.2"/>
+    <rect x="0" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="12.8" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="19.2" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="25.6" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="38.4" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="0" y="12.8" width="5" height="5" rx="1.2"/>
+    <rect x="6.4" y="12.8" width="5" height="5" rx="1.2"/>
+    <rect x="12.8" y="12.8" width="5" height="5" rx="1.2"/>
+    <rect x="25.6" y="12.8" width="5" height="5" rx="1.2"/>
+    <rect x="32" y="12.8" width="5" height="5" rx="1.2"/>
+    <rect x="38.4" y="12.8" width="5" height="5" rx="1.2"/>
+    <rect x="6.4" y="19.2" width="5" height="5" rx="1.2"/>
+    <rect x="19.2" y="19.2" width="5" height="5" rx="1.2"/>
+    <rect x="32" y="19.2" width="5" height="5" rx="1.2"/>
+    <rect x="0" y="25.6" width="5" height="5" rx="1.2"/>
+    <rect x="6.4" y="25.6" width="5" height="5" rx="1.2"/>
+    <rect x="12.8" y="25.6" width="5" height="5" rx="1.2"/>
+    <rect x="25.6" y="25.6" width="5" height="5" rx="1.2"/>
+    <rect x="38.4" y="25.6" width="5" height="5" rx="1.2"/>
+    <rect x="0" y="32" width="5" height="5" rx="1.2"/>
+    <rect x="12.8" y="32" width="5" height="5" rx="1.2"/>
+    <rect x="19.2" y="32" width="5" height="5" rx="1.2"/>
+    <rect x="32" y="32" width="5" height="5" rx="1.2"/>
+    <rect x="0" y="38.4" width="5" height="5" rx="1.2"/>
+    <rect x="6.4" y="38.4" width="5" height="5" rx="1.2"/>
+    <rect x="12.8" y="38.4" width="5" height="5" rx="1.2"/>
+    <rect x="25.6" y="38.4" width="5" height="5" rx="1.2"/>
+    <rect x="38.4" y="38.4" width="5" height="5" rx="1.2"/>
+  </g>
+  <g transform="translate(432.3 106.3)" fill="#8B5CF6">
+    <rect x="6.4" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="32" y="6.4" width="5" height="5" rx="1.2"/>
+    <rect x="6.4" y="32" width="5" height="5" rx="1.2"/>
+  </g>
+  <text class="ro-label" x="454" y="180" text-anchor="middle">Table QR</text>
+  <text class="ro-sub" x="454" y="194" text-anchor="middle">Scan to order</text>
+
+  <rect x="512" y="84" width="160" height="140" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
+  <circle cx="527" cy="101" r="6" fill="#8B5CF6" fill-opacity="0.22"/>
+  <circle cx="527" cy="101" r="2.8" fill="#A78BFA"/>
+  <text class="ro-label" x="538" y="105">Live orders</text>
+
+  <rect x="522" y="116" width="140" height="26" rx="8" fill="#201938" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="534" cy="129" r="3.2" fill="#A78BFA"/>
+  <rect x="543" y="124" width="42" height="4.5" rx="2.2" fill="#E4DBFF"/>
+  <rect x="543" y="131.5" width="26" height="3.5" rx="1.75" fill="#6A6088"/>
+  <rect x="620" y="122" width="34" height="14" rx="7" fill="#8B5CF6" fill-opacity="0.85"/>
+
+  <rect x="522" y="148" width="140" height="26" rx="8" fill="#191524" stroke="#2B2440" stroke-width="1"/>
+  <circle cx="534" cy="161" r="3.2" fill="#8B5CF6" fill-opacity="0.65"/>
+  <rect x="543" y="156" width="42" height="4.5" rx="2.2" fill="#7F74A0"/>
+  <rect x="543" y="163.5" width="26" height="3.5" rx="1.75" fill="#3B3550"/>
+  <rect x="620" y="154" width="34" height="14" rx="7" fill="#8B5CF6" fill-opacity="0.5"/>
+
+  <rect x="522" y="180" width="140" height="26" rx="8" fill="#191524" stroke="#2B2440" stroke-width="1"/>
+  <circle cx="534" cy="193" r="3.2" fill="#5B4F84"/>
+  <rect x="543" y="188" width="42" height="4.5" rx="2.2" fill="#7F74A0"/>
+  <rect x="543" y="195.5" width="26" height="3.5" rx="1.75" fill="#3B3550"/>
+  <rect x="620" y="186" width="34" height="14" rx="7" fill="#8B5CF6" fill-opacity="0.22"/>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-labelledby="ka-title ka-desc">
+  <title id="ka-title">KashiED — frontend demo of an education platform</title>
+  <desc id="ka-desc">KashiED project cover card for IGCSE/IB, skill courses, and school enquiries. Linked to the live demo.</desc>
+
+  <defs>
+    <linearGradient id="ka-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090F"/>
+      <stop offset="0.55" stop-color="#0E0E17"/>
+      <stop offset="1" stop-color="#151024"/>
+    </linearGradient>
+    <radialGradient id="ka-glow-a" cx="0.82" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ka-glow-b" cx="0" cy="1" r="0.6">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ka-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="ka-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17131F"/>
+      <stop offset="1" stop-color="#0E0C15"/>
+    </linearGradient>
+    <linearGradient id="ka-hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A2A6E"/>
+      <stop offset="1" stop-color="#1B1530"/>
+    </linearGradient>
+    <pattern id="ka-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="ka-clip">
+      <rect width="720" height="280" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .ka-eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.6px; fill: #C4B5FD; }
+    .ka-title { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; letter-spacing: -1.4px; fill: #F8FAFC; }
+    .ka-tagline { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 500; fill: #C4B5FD; }
+    .ka-cta { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0B0B12; }
+    .ka-url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 9px; fill: #A1A1AA; }
+    .ka-hero-text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.2px; fill: #F8FAFC; }
+    .ka-label { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #F4F1FF; }
+  </style>
+
+  <g clip-path="url(#ka-clip)">
+    <rect width="720" height="280" fill="url(#ka-bg)"/>
+    <rect width="720" height="280" fill="url(#ka-grid)"/>
+    <rect width="720" height="280" fill="url(#ka-glow-a)"/>
+    <rect width="720" height="280" fill="url(#ka-glow-b)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="718.5" height="278.5" rx="21.25" fill="none" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <rect x="44" y="40" width="268" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.38"/>
+  <text class="ka-eyebrow" x="58" y="57">02 · EDUCATION · FRONTEND DEMO</text>
+
+  <text class="ka-title" x="44" y="116">KashiED</text>
+  <text class="ka-tagline" x="44" y="148">IGCSE/IB, skill courses &amp;</text>
+  <text class="ka-tagline" x="44" y="171">school enquiries.</text>
+
+  <rect x="44" y="200" width="150" height="40" rx="20" fill="url(#ka-accent)"/>
+  <text class="ka-cta" x="64" y="225">Live demo</text>
+  <path d="M152 220h14m-5-5 5 5-5 5" fill="none" stroke="#0B0B12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="392" y="40" width="296" height="200" rx="18" fill="url(#ka-panel)" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1.2"/>
+  <circle cx="410" cy="55" r="3.5" fill="#3E3852"/>
+  <circle cx="422" cy="55" r="3.5" fill="#4C4468"/>
+  <circle cx="434" cy="55" r="3.5" fill="#8B5CF6"/>
+  <rect x="448" y="46" width="168" height="18" rx="9" fill="#1E1A2D"/>
+  <text class="ka-url" x="461" y="58">kashied-frontend.vercel.app</text>
+  <line x1="392" y1="70" x2="688" y2="70" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+  <rect x="408" y="84" width="264" height="52" rx="12" fill="url(#ka-hero)" stroke="#6B58B0" stroke-opacity="0.6" stroke-width="1"/>
+  <text class="ka-hero-text" x="422" y="115">IGCSE &amp; IB</text>
+  <g transform="translate(626 97) scale(1.1)">
+    <path d="M12 2 23 7.5 12 13 1 7.5 12 2z" fill="#C4B5FD" fill-opacity="0.2" stroke="#C4B5FD" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M6 10.6v4.1c1.7 1.6 3.9 2.4 6 2.4s4.3-.8 6-2.4v-4.1" fill="none" stroke="#C4B5FD" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M23 7.5v5.2" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <rect x="408" y="148" width="126" height="76" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
+  <circle cx="432" cy="169" r="12" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1"/>
+  <path d="M428.5 163.2l8.5 5.8-8.5 5.8v-11.6z" fill="#C4B5FD"/>
+  <text class="ka-label" x="420" y="203">Skill courses</text>
+  <rect x="420" y="211" width="44" height="4" rx="2" fill="#2F2A45"/>
+
+  <rect x="546" y="148" width="126" height="76" rx="12" fill="#14111E" stroke="#2C2540" stroke-width="1"/>
+  <circle cx="570" cy="169" r="12" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1"/>
+  <path d="M562.5 163h15a2.5 2.5 0 0 1 2.5 2.5v6a2.5 2.5 0 0 1-2.5 2.5h-9l-4.5 3.2V174h-1.5a2.5 2.5 0 0 1-2.5-2.5v-6a2.5 2.5 0 0 1 2.5-2.5z" fill="#C4B5FD" fill-opacity="0.9"/>
+  <circle cx="566" cy="168.5" r="1.2" fill="#2A1F52"/>
+  <circle cx="570" cy="168.5" r="1.2" fill="#2A1F52"/>
+  <circle cx="574" cy="168.5" r="1.2" fill="#2A1F52"/>
+  <text class="ka-label" x="558" y="203">School enquiries</text>
+  <rect x="558" y="211" width="56" height="4" rx="2" fill="#2F2A45"/>
+</svg>

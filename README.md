@@ -96,6 +96,8 @@
   <a href="https://github.com/Ankitjha9732/REPOREADY"><img src="https://img.shields.io/badge/Source_Code-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
 </p>
 
+<hr />
+
 <h3 align="center">🎓 KashiED</h3>
 <p align="center"><strong>Explore international curricula and planned future skills.</strong></p>
 <ul>
@@ -116,6 +118,8 @@
   &nbsp;
   <a href="https://github.com/Ankitjha9732/KashiED"><img src="https://img.shields.io/badge/Source_Code-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
 </p>
+
+<hr />
 
 <h3 align="center">📚 Syllabus Tracker</h3>
 <p align="center"><strong>See what you've covered and what's left.</strong></p>

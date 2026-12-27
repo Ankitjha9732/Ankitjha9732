@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portrait-banner.gif" alt="Ankit Jha banner" width="70%" />
+  <img src="./aura-banner.jpg" width="100%" alt="Banner">
 </p>
 
 ---
@@ -62,34 +62,62 @@
 <h2 align="center">🚀 Top Projects</h2>
 
 <table width="100%">
-  <thead>
-    <tr>
-      <th align="center">Project</th>
-      <th align="center">Description</th>
-      <th align="center">Tech</th>
-      <th align="center">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><strong>RepoReady</strong></td>
-      <td align="center">AI interview prep based on your GitHub repo</td>
-      <td align="center">React, Express, MongoDB</td>
-      <td align="center"><a href="https://repoready-beryl.vercel.app">Live</a><br /><a href="https://github.com/Ankitjha9732/REPOREADY">Code</a></td>
-    </tr>
-    <tr>
-      <td align="center"><strong>KashiED</strong></td>
-      <td align="center">Education platform prototype for IB/IGCSE and skill courses</td>
-      <td align="center">React, TypeScript, Tailwind CSS</td>
-      <td align="center"><a href="https://kashied-frontend.vercel.app/">Live</a></td>
-    </tr>
-    <tr>
-      <td align="center"><strong>Syllabus Tracker</strong></td>
-      <td align="center">Track syllabus progress</td>
-      <td align="center">React, Vite, Tailwind CSS</td>
-      <td align="center"><a href="https://syllabus-tracker-beta.vercel.app/">Live</a><br /><a href="https://github.com/Ankitjha9732/SYLLABUS-TRACKER">Code</a></td>
-    </tr>
-  </tbody>
+<tr>
+<th width="30%">Project</th>
+<th width="70%">What's inside</th>
+</tr>
+<tr>
+<td align="center">
+<h3>🧠 RepoReady</h3>
+<p><i>Know your code before you defend it</i></p>
+<a href="https://repoready-beryl.vercel.app">🌐 Live</a> &nbsp;|&nbsp; <a href="https://github.com/Ankitjha9732/REPOREADY">💻 Code</a>
+</td>
+<td>
+🔍 Analyzes your GitHub repository<br>
+🎤 Prepares you to defend the project in technical interviews<br>
+🔐 GitHub OAuth sign-in<br>
+🤖 AI providers: Gemini, Groq, OpenAI<br><br>
+<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+<img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>🎓 KashiED</h3>
+<p><i>Education platform prototype</i></p>
+<a href="https://kashied-frontend.vercel.app/">🌐 Live</a>
+</td>
+<td>
+📘 Guided IB / IGCSE curriculum selection<br>
+🛠️ Skill course catalog with course view pages<br>
+🏫 School partnership enquiry flow<br>
+📝 Waitlist and enquiry forms (frontend demo)<br><br>
+<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Framer_Motion-000000?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion">
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>📚 Syllabus Tracker</h3>
+<p><i>Keep your studies on track</i></p>
+<a href="https://syllabus-tracker-beta.vercel.app/">🌐 Live</a> &nbsp;|&nbsp; <a href="https://github.com/Ankitjha9732/SYLLABUS-TRACKER">💻 Code</a>
+</td>
+<td>
+✅ Track your syllabus progress<br>
+🧭 Client-side routing with React Router<br>
+🔗 API requests with Axios<br>
+✨ Animations with Framer Motion<br><br>
+<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+<img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/React_Router-000000?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
+</td>
+</tr>
 </table>
 
 ---

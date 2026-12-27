@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./aura-banner.jpg" width="100%" alt="Banner">
+  <img src="./moonknight-banner-hd.png" width="100%" alt="Banner">
 </p>
 
 ---
@@ -10,7 +10,7 @@
   <a href="https://ankit-portfolio-puce.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Ankitjha9732"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/ankitjhaa"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ankitjha87889@gamil.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:ankitjha87889@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
 </p>
 
 ---

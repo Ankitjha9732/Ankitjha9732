@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="assets/Aura.jpg" alt="Aura artwork" width="100%" />
+</div>
+
+<div align="center">
   <a href="https://ankit-portfolio-puce.vercel.app/">
     <img src="assets/portrait-banner.gif" alt="Ankit Jha portfolio banner" width="100%" />
   </a>

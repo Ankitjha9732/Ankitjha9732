@@ -1,28 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
-  <title id="title">Syllabus Tracker — study planning and progress</title>
-  <desc id="desc">Syllabus hierarchy, completion status, streak, and progress charts.</desc>
-  <rect width="720" height="280" fill="#151513"/>
-  <rect x="28" y="28" width="664" height="224" rx="18" fill="#1D1D19" stroke="#38382F"/>
-  <text x="58" y="68" fill="#C66A45" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2">04 / STUDY PROGRESS</text>
-  <text x="58" y="112" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">Syllabus Tracker</text>
-  <text x="58" y="144" fill="#C9C4B7" font-family="system-ui, sans-serif" font-size="16">From syllabus to measurable progress.</text>
-  <rect x="58" y="174" width="154" height="32" rx="16" fill="#C66A45"/>
-  <text x="78" y="195" fill="#FFF8F0" font-family="system-ui, sans-serif" font-size="13" font-weight="800">LIVE DEMO</text>
-  <rect x="270" y="58" width="390" height="166" rx="12" fill="#25251F"/>
-  <rect x="270" y="58" width="390" height="36" rx="12" fill="#30302A"/>
-  <text x="292" y="80" fill="#99978C" font-family="ui-monospace, monospace" font-size="9">SYLLABUS / MERN STACK</text>
-  <rect x="292" y="112" width="166" height="92" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
-  <circle cx="312" cy="134" r="6" fill="#B9C88A"/><rect x="326" y="130" width="98" height="6" rx="3" fill="#77786B"/>
-  <circle cx="312" cy="156" r="6" fill="#C66A45"/><rect x="326" y="152" width="72" height="6" rx="3" fill="#77786B"/>
-  <circle cx="312" cy="178" r="6" fill="none" stroke="#77786B" stroke-width="2"/><rect x="326" y="174" width="88" height="6" rx="3" fill="#77786B"/>
-  <rect x="474" y="112" width="164" height="42" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
-  <text x="490" y="137" fill="#F4F0E6" font-family="system-ui, sans-serif" font-size="12" font-weight="800">STREAK  ·  12 DAYS</text>
-  <rect x="474" y="162" width="164" height="42" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
-  <rect x="490" y="174" width="12" height="18" fill="#77786B"/>
-  <rect x="510" y="168" width="12" height="24" fill="#77786B"/>
-  <rect x="530" y="176" width="12" height="16" fill="#B9C88A"/>
-  <rect x="550" y="162" width="12" height="30" fill="#C66A45"/>
-  <rect x="570" y="170" width="12" height="22" fill="#77786B"/>
-  <rect x="590" y="156" width="12" height="36" fill="#C66A45"/>
-  <line x1="486" y1="192" x2="628" y2="192" stroke="#77786B" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Syllabus Tracker learning progress dashboard</title>
+  <desc id="desc">Syllabus hierarchy, status, streak, and progress chart interface.</desc>
+  <rect width="720" height="300" fill="#F2EFE6"/>
+  <rect x="24" y="24" width="672" height="252" fill="#FBFAF5" stroke="#23231F"/>
+  <text x="48" y="58" fill="#C55738" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="2">04 / LEARNING PROGRESS</text>
+  <text x="48" y="105" fill="#23231F" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">Syllabus Tracker</text>
+  <text x="48" y="131" fill="#65645D" font-family="system-ui, sans-serif" font-size="14">Plan the work. Measure the progress.</text>
+  <line x1="48" y1="154" x2="672" y2="154" stroke="#D7D2C5"/>
+  <rect x="48" y="176" width="300" height="76" fill="#23231F"/>
+  <text x="64" y="198" fill="#C55738" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">SYLLABUS</text>
+  <circle cx="66" cy="224" r="5" fill="#C55738"/>
+  <rect x="78" y="220" width="138" height="7" fill="#BDBAB0"/>
+  <circle cx="66" cy="242" r="5" fill="#FBFAF5" stroke="#65645D"/>
+  <rect x="78" y="238" width="112" height="7" fill="#65645D"/>
+  <rect x="366" y="176" width="306" height="76" fill="#E7E3D7" stroke="#BDB8A9"/>
+  <text x="382" y="198" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">PROGRESS</text>
+  <line x1="382" y1="238" x2="656" y2="238" stroke="#BDB8A9"/>
+  <rect x="382" y="210" width="18" height="28" fill="#65645D"/>
+  <rect x="414" y="198" width="18" height="40" fill="#65645D"/>
+  <rect x="446" y="218" width="18" height="20" fill="#65645D"/>
+  <rect x="478" y="188" width="18" height="50" fill="#C55738"/>
+  <rect x="510" y="204" width="18" height="34" fill="#65645D"/>
+  <rect x="542" y="180" width="18" height="58" fill="#23231F"/>
+  <text x="586" y="216" fill="#23231F" font-family="system-ui, sans-serif" font-size="11" font-weight="700">STREAK</text>
+  <text x="586" y="238" fill="#65645D" font-family="system-ui, sans-serif" font-size="12">12 days</text>
 </svg>

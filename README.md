@@ -1,141 +1,133 @@
 # Ankit Jha
 
-**Frontend & Full Stack Developer**
+### Frontend & Full Stack Developer
 
-I build modern web applications, interactive interfaces, and practical software products with React and the MERN stack. My work sits at the intersection of clean implementation, thoughtful interaction design, and useful real-world functionality.
+I build modern web applications, thoughtful interfaces, and practical software products with React and the MERN stack.
 
-[Portfolio](https://ankit-portfolio-puce.vercel.app/) · [GitHub](https://github.com/Ankitjha9732) · [LinkedIn](https://www.linkedin.com/in/ankitjhaa/)
+<sub>[Portfolio](https://ankit-portfolio-puce.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/Ankitjha9732) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ankitjhaa/)</sub>
 
 ---
 
 ## Selected work
 
-### 01 / RepoReady
+### 01
 
-**AI-assisted repository understanding and interview preparation**
+# RepoReady
 
-RepoReady turns a GitHub repository into a practical study workspace. It connects with GitHub, analyzes repository structure and source code, maps the technology stack and architecture, identifies knowledge gaps, and creates repository-specific interview preparation material.
+**AI-powered repository understanding and technical interview preparation**
+
+RepoReady connects to GitHub to analyze repository structure and source code, map architecture and dependencies, identify knowledge gaps, and generate project-specific interview preparation.
 
 <a href="https://repoready-beryl.vercel.app">
-  <img src="assets/repoready-cover.svg" alt="RepoReady AI repository understanding and interview preparation platform" width="100%" />
+  <img src="assets/repoready-cover.svg" alt="RepoReady repository analysis and interview preparation interface" width="100%">
 </a>
 
-**Built around**
+**Implemented**
 
-`GitHub OAuth` `Repository analysis` `Architecture X-Ray` `Knowledge gaps` `Project defense` `Mock interviews` `Preparation plans`
+GitHub OAuth · Repository browser · Deep codebase analysis · Architecture X-Ray · Knowledge gaps · Project-defense questions · Mock interview feedback · Preparation plans
 
 **Stack**
 
-`React 19` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Gemini` `Groq` `OpenAI`
+React 19 · Vite · Tailwind CSS · Node.js · Express · MongoDB · Gemini · Groq · OpenAI
 
-[Live demo](https://repoready-beryl.vercel.app) · [Source code](https://github.com/Ankitjha9732/REPOREADY)
+[Live project ↗](https://repoready-beryl.vercel.app) &nbsp;&nbsp; [Source code ↗](https://github.com/Ankitjha9732/REPOREADY)
 
 ---
 
-### 02 / EnglishSathi
+### 02
 
-**A local-first reader and English learning workspace**
+# EnglishSathi
 
-EnglishSathi combines document reading with translation, vocabulary practice, and communication exercises. It supports TXT and text-based PDF uploads, automatic English–Hindi translation, saved words and flashcards, speaking and writing practice, quizzes, and conversation roleplay.
+**A local-first English reader, translator, and learning workspace**
+
+EnglishSathi combines TXT and text-based PDF reading with English–Hindi translation, saved vocabulary, flashcards, speaking and writing practice, quizzes, and conversation roleplay.
 
 <a href="https://github.com/Ankitjha9732/English-Sathi">
-  <img src="assets/english-sathi-cover.svg" alt="EnglishSathi local-first English reader and learning workspace" width="100%" />
+  <img src="assets/english-sathi-cover.svg" alt="EnglishSathi reading and translation interface" width="100%">
 </a>
 
-**Built around**
+**Implemented**
 
-`Book & PDF reader` `English–Hindi translation` `Vocabulary` `Flashcards` `Spaced repetition` `Speaking practice` `Writing feedback`
+Book and PDF reader · Automatic translation · Vocabulary · Flashcards · Spaced repetition · Speaking score · Writing feedback · Learning quiz · Conversation practice
 
 **Stack**
 
-`Next.js` `TypeScript` `Tailwind CSS` `FastAPI` `Python` `SQLite` `Google Translation` `OpenAI / Anthropic`
+Next.js · TypeScript · Tailwind CSS · FastAPI · Python · SQLite · Google Translation
 
-[Source code](https://github.com/Ankitjha9732/English-Sathi)
+[Source code ↗](https://github.com/Ankitjha9732/English-Sathi)
 
-*Local application: no hosted demo.*
+<sub>Local application — no hosted demo.</sub>
 
 ---
 
-### 03 / KashiED
+### 03
 
-**Education platform for curriculum, upskilling, and school enquiries**
+# KashiED
 
-KashiED is a frontend-first education platform focused on IGCSE and IB curriculum preparation, skill courses, student dashboards, and school enquiries. The repository currently presents the product experience and interface; its backend is planned for a later phase.
+**An education platform frontend for IGCSE/IB learning, upskilling, and school enquiries**
+
+KashiED is frontend-first. It presents curriculum pathways, skill courses, student dashboards, course views, FAQs, and school enquiry flows. The backend is a later phase rather than a completed part of the product.
 
 <a href="https://kashied-frontend.vercel.app/">
-  <img src="assets/kashied-cover.svg" alt="KashiED education platform frontend" width="100%" />
+  <img src="assets/kashied-cover.svg" alt="KashiED education platform frontend" width="100%">
 </a>
 
 **Stack**
 
-`React` `TypeScript` `Vite` `React Router` `Tailwind CSS` `Framer Motion` `React Hook Form`
+React · TypeScript · Vite · React Router · Tailwind CSS · Framer Motion · React Hook Form
 
-[Live demo](https://kashied-frontend.vercel.app/) · [Source code](https://github.com/Ankitjha9732/KashiED)
-
-*Frontend product demo.*
+[Live project ↗](https://kashied-frontend.vercel.app/) &nbsp;&nbsp; [Source code ↗](https://github.com/Ankitjha9732/KashiED)
 
 ---
 
-### 04 / Syllabus Tracker
+### 04
 
-**A MERN study planner for turning a syllabus into measurable progress**
+# Syllabus Tracker
 
-Syllabus Tracker helps students organize modules, topics, and subtopics across learning paths. It includes status tracking, custom content and notes, calculated progress, streaks, an activity heatmap, and dashboard charts.
+**A study planner that turns syllabi into measurable progress**
+
+A MERN application for managing learning modules, topics, subtopics, custom content, notes, and status. It also calculates progress, tracks streaks and activity, and presents dashboard charts.
 
 <a href="https://syllabus-tracker-beta.vercel.app/">
-  <img src="assets/syllabus-tracker-cover.svg" alt="Syllabus Tracker study planning and progress dashboard" width="100%" />
+  <img src="assets/syllabus-tracker-cover.svg" alt="Syllabus Tracker learning progress dashboard" width="100%">
 </a>
-
-**Built around**
-
-`Learning paths` `Progress tracking` `Custom content` `Notes` `Streaks` `Activity heatmap` `Dashboard charts`
 
 **Stack**
 
-`React 18` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Recharts`
+React 18 · Vite · Tailwind CSS · Node.js · Express · MongoDB · Mongoose · JWT · Recharts
 
-[Live demo](https://syllabus-tracker-beta.vercel.app/) · [Source code](https://github.com/Ankitjha9732/SYLLABUS-TRACKER)
+[Live project ↗](https://syllabus-tracker-beta.vercel.app/) &nbsp;&nbsp; [Source code ↗](https://github.com/Ankitjha9732/SYLLABUS-TRACKER)
 
 ---
 
 ## About
 
-B.Tech CSE (AI & ML) student · Frontend and full-stack development · React and modern JavaScript · Exploring the MERN stack
-
-I learn through real projects, with an interest in creative interfaces, smooth interactions, practical software, and clear code. My current work is focused on understanding systems more deeply rather than only assembling screens.
+B.Tech CSE (AI & ML) student, working primarily in frontend and full-stack development. I use React and modern JavaScript to build practical applications, learn MERN development through real projects, and improve the clarity of every interface and system I create.
 
 ---
 
-## Technologies
+## Technology
 
-| Frontend | Backend & Data | Tools & Deployment |
-|---|---|---|
-| HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS · Framer Motion | Node.js · Express.js · REST APIs · MongoDB · Mongoose · SQLite | Git · GitHub · VS Code · Postman · Vercel · Render |
+**Frontend**  
+JavaScript · React · HTML · CSS · Vite · Tailwind CSS · GSAP
 
-**AI development:** Gemini · Groq · OpenAI · GitHub Copilot
+**Backend**  
+Node.js · Express.js · REST APIs
+
+**Database**  
+MongoDB · Mongoose
+
+**Tools**  
+Git · GitHub · VS Code · Postman · Vercel · Render
 
 ---
 
 ## Current focus
 
-- Building practical, full-stack web applications
-- Improving backend architecture and data modeling
-- Exploring AI-powered developer products
-- Understanding project structure and codebases
-- Creating polished, accessible user experiences
+Building practical web applications · improving full-stack architecture · exploring AI-powered developer tools · understanding codebases · crafting clearer interactions
 
 ---
 
-## GitHub activity
+## Elsewhere
 
-<a href="https://github.com/Ankitjha9732">
-  <img src="https://raw.githubusercontent.com/Ankitjha9732/Ankitjha9732/main/github-metrics.svg" alt="GitHub activity and repository metrics" width="100%" />
-</a>
-
----
-
-## Contact
-
-[Portfolio](https://ankit-portfolio-puce.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ankitjhaa/) · [GitHub](https://github.com/Ankitjha9732)
-
-Open to frontend and full-stack developer opportunities.
+[Portfolio](https://ankit-portfolio-puce.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ankitjhaa/) &nbsp;·&nbsp; [GitHub](https://github.com/Ankitjha9732)

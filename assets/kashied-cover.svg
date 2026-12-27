@@ -1,25 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
-  <title id="title">KashiED — education platform frontend</title>
-  <desc id="desc">IGCSE and IB curriculum, skill courses, and school enquiry interface.</desc>
-  <rect width="720" height="280" fill="#151513"/>
-  <rect x="28" y="28" width="664" height="224" rx="18" fill="#1D1D19" stroke="#38382F"/>
-  <text x="58" y="68" fill="#C66A45" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2">03 / EDUCATION · FRONTEND FIRST</text>
-  <text x="58" y="112" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700">KashiED</text>
-  <text x="58" y="144" fill="#C9C4B7" font-family="system-ui, sans-serif" font-size="16">Curriculum, skills, and school support.</text>
-  <rect x="58" y="174" width="154" height="32" rx="16" fill="#C66A45"/>
-  <text x="78" y="195" fill="#FFF8F0" font-family="system-ui, sans-serif" font-size="13" font-weight="800">LIVE DEMO</text>
-  <rect x="270" y="58" width="390" height="166" rx="12" fill="#F0ECDC"/>
-  <rect x="270" y="58" width="390" height="36" rx="12" fill="#DDD7C7"/>
-  <rect x="292" y="72" width="58" height="8" rx="4" fill="#C66A45"/>
-  <rect x="558" y="70" width="78" height="12" rx="6" fill="#B3AF9F"/>
-  <rect x="292" y="112" width="168" height="92" rx="10" fill="#25251F"/>
-  <text x="310" y="142" fill="#F4F0E6" font-family="Georgia, serif" font-size="18">IGCSE / IB</text>
-  <rect x="310" y="158" width="118" height="5" rx="2.5" fill="#B9C88A"/>
-  <rect x="310" y="174" width="82" height="5" rx="2.5" fill="#77786B"/>
-  <rect x="476" y="112" width="78" height="92" rx="10" fill="#DDD7C7"/>
-  <circle cx="515" cy="145" r="15" fill="#C66A45"/>
-  <rect x="490" y="174" width="50" height="5" rx="2.5" fill="#77786B"/>
-  <rect x="566" y="112" width="72" height="92" rx="10" fill="#DDD7C7"/>
-  <circle cx="602" cy="145" r="15" fill="#B9C88A"/>
-  <rect x="580" y="174" width="44" height="5" rx="2.5" fill="#77786B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">KashiED education platform frontend</title>
+  <desc id="desc">IGCSE and IB curriculum, skill courses, and school enquiry sections.</desc>
+  <rect width="720" height="300" fill="#F2EFE6"/>
+  <rect x="24" y="24" width="672" height="252" fill="#FBFAF5" stroke="#23231F"/>
+  <text x="48" y="58" fill="#C55738" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="2">03 / EDUCATION PLATFORM</text>
+  <text x="48" y="105" fill="#23231F" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">KashiED</text>
+  <text x="48" y="131" fill="#65645D" font-family="system-ui, sans-serif" font-size="14">Curriculum · upskilling · enquiries</text>
+  <line x1="48" y1="154" x2="672" y2="154" stroke="#D7D2C5"/>
+  <rect x="48" y="176" width="198" height="76" fill="#23231F"/>
+  <text x="64" y="202" fill="#C55738" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">CURRICULUM</text>
+  <text x="64" y="226" fill="#FBFAF5" font-family="Georgia, serif" font-size="18">IGCSE / IB</text>
+  <rect x="264" y="176" width="198" height="76" fill="#E7E3D7" stroke="#BDB8A9"/>
+  <text x="280" y="202" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">UPSKILL</text>
+  <text x="280" y="226" fill="#23231F" font-family="Georgia, serif" font-size="18">Skill courses</text>
+  <rect x="480" y="176" width="192" height="76" fill="#FBFAF5" stroke="#23231F"/>
+  <text x="496" y="202" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">SCHOOLS</text>
+  <text x="496" y="226" fill="#23231F" font-family="Georgia, serif" font-size="18">Enquiries</text>
 </svg>

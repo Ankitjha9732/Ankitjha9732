@@ -1,24 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
-  <title id="title">EnglishSathi — local-first English learning workspace</title>
-  <desc id="desc">A reading, translation, and vocabulary practice interface.</desc>
-  <rect width="720" height="280" fill="#151513"/>
-  <path d="M0 220C160 180 250 270 410 215S620 120 720 155V280H0Z" fill="#1C1C18"/>
-  <rect x="28" y="28" width="664" height="224" rx="18" fill="#1D1D19" stroke="#38382F"/>
-  <text x="58" y="68" fill="#B9C88A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">02 / LOCAL-ONLY LEARNING</text>
-  <text x="58" y="112" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">EnglishSathi</text>
-  <text x="58" y="144" fill="#C9C4B7" font-family="system-ui, sans-serif" font-size="16">Read. Understand. Practice.</text>
-  <rect x="58" y="174" width="188" height="32" rx="16" fill="#B9C88A"/>
-  <text x="78" y="195" fill="#171713" font-family="system-ui, sans-serif" font-size="13" font-weight="800">OPEN SOURCE</text>
-  <rect x="278" y="58" width="380" height="166" rx="12" fill="#F0ECDC"/>
-  <line x1="278" y1="58" x2="278" y2="224" stroke="#D3CDBB" stroke-width="2"/>
-  <text x="306" y="92" fill="#1F1F1A" font-family="Georgia, 'Times New Roman', serif" font-size="20">The world is full of</text>
-  <text x="306" y="118" fill="#1F1F1A" font-family="Georgia, 'Times New Roman', serif" font-size="20">possibilities.</text>
-  <rect x="306" y="146" width="112" height="3" fill="#B9C88A"/>
-  <text x="306" y="174" fill="#69675E" font-family="system-ui, sans-serif" font-size="12">Selected text</text>
-  <rect x="488" y="58" width="170" height="166" rx="12" fill="#26261F"/>
-  <text x="508" y="92" fill="#B9C88A" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.5">TRANSLATION</text>
-  <text x="508" y="128" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="20">दुनिया अवसरों से</text>
-  <text x="508" y="154" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="20">भरी है।</text>
-  <rect x="508" y="178" width="120" height="28" rx="14" fill="#38382F"/>
-  <text x="525" y="196" fill="#DDD7C7" font-family="system-ui, sans-serif" font-size="11">SAVE PHRASE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">EnglishSathi reading and translation workspace</title>
+  <desc id="desc">A split reading page with English text, Hindi translation, and saved vocabulary.</desc>
+  <rect width="720" height="300" fill="#F2EFE6"/>
+  <rect x="24" y="24" width="672" height="252" fill="#23231F" stroke="#23231F"/>
+  <text x="48" y="58" fill="#C55738" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="2">02 / LOCAL-ONLY LEARNING</text>
+  <text x="48" y="105" fill="#FBFAF5" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">EnglishSathi</text>
+  <text x="48" y="131" fill="#BDBAB0" font-family="system-ui, sans-serif" font-size="14">Read · understand · practice</text>
+  <rect x="48" y="154" width="624" height="98" fill="#FBFAF5"/>
+  <rect x="48" y="154" width="400" height="98" fill="#F9F7EF"/>
+  <text x="68" y="181" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">READING PAGE</text>
+  <text x="68" y="215" fill="#23231F" font-family="Georgia, 'Times New Roman', serif" font-size="18">The world is full of possibilities.</text>
+  <line x1="448" y1="154" x2="448" y2="252" stroke="#D7D2C5"/>
+  <text x="468" y="181" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">HINDI</text>
+  <text x="468" y="215" fill="#23231F" font-family="system-ui, sans-serif" font-size="17">दुनिया अवसरों से भरी है।</text>
+  <rect x="468" y="228" width="94" height="12" fill="#E4A08E"/>
 </svg>

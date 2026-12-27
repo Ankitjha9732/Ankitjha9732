@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
-  <title id="title">RepoReady — GitHub repository interview preparation</title>
-  <desc id="desc">Repository analysis, architecture X-Ray, mock interview, and preparation planning.</desc>
-  <rect width="720" height="280" fill="#151513"/>
-  <rect x="28" y="28" width="664" height="224" rx="18" fill="#1D1D19" stroke="#38382F"/>
-  <text x="58" y="68" fill="#C66A45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">01 / FLAGSHIP PROJECT</text>
-  <text x="58" y="112" fill="#F4F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700">RepoReady</text>
-  <text x="58" y="144" fill="#C9C4B7" font-family="system-ui, sans-serif" font-size="16">Know your code before you defend it.</text>
-  <rect x="58" y="174" width="154" height="32" rx="16" fill="#C66A45"/>
-  <text x="78" y="195" fill="#FFF8F0" font-family="system-ui, sans-serif" font-size="13" font-weight="800">LIVE DEMO</text>
-  <rect x="270" y="58" width="390" height="166" rx="12" fill="#25251F"/>
-  <rect x="270" y="58" width="390" height="36" rx="12" fill="#30302A"/>
-  <circle cx="292" cy="76" r="4" fill="#C66A45"/><circle cx="306" cy="76" r="4" fill="#8B8A7D"/><circle cx="320" cy="76" r="4" fill="#56564E"/>
-  <text x="342" y="80" fill="#99978C" font-family="ui-monospace, monospace" font-size="9">github.com / repository</text>
-  <rect x="292" y="112" width="112" height="90" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
-  <text x="306" y="134" fill="#B9C88A" font-family="ui-monospace, monospace" font-size="9">SOURCE MAP</text>
-  <path d="M306 150h68M306 160h48M306 170h60M306 180h38" stroke="#77786B" stroke-width="4" stroke-linecap="round"/>
-  <path d="M404 148h46M450 148h62M450 148v30M404 178h108" fill="none" stroke="#C66A45" stroke-width="2" stroke-dasharray="4 5"/>
-  <rect x="520" y="112" width="118" height="90" rx="8" fill="#1B1B18" stroke="#3E3E35"/>
-  <text x="536" y="134" fill="#B9C88A" font-family="ui-monospace, monospace" font-size="9">READINESS</text>
-  <circle cx="579" cy="170" r="27" fill="none" stroke="#3E3E35" stroke-width="7"/>
-  <path d="M579 143a27 27 0 1 1-22 43" fill="none" stroke="#C66A45" stroke-width="7" stroke-linecap="round"/>
-  <text x="565" y="175" fill="#F4F0E6" font-family="system-ui, sans-serif" font-size="15" font-weight="800">82</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">RepoReady repository intelligence workspace</title>
+  <desc id="desc">Repository analysis, architecture map, and interview readiness interface.</desc>
+  <rect width="720" height="300" fill="#F2EFE6"/>
+  <rect x="24" y="24" width="672" height="252" fill="#FBFAF5" stroke="#23231F"/>
+  <text x="48" y="58" fill="#C55738" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="2">01 / REPOSITORY INTELLIGENCE</text>
+  <text x="48" y="105" fill="#23231F" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">RepoReady</text>
+  <text x="48" y="131" fill="#65645D" font-family="system-ui, sans-serif" font-size="14">Understand the code. Prepare the defense.</text>
+  <line x1="48" y1="154" x2="672" y2="154" stroke="#D7D2C5"/>
+  <rect x="48" y="176" width="186" height="76" fill="#23231F"/>
+  <text x="64" y="198" fill="#C55738" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">ANALYSIS</text>
+  <text x="64" y="226" fill="#FBFAF5" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Architecture</text>
+  <text x="64" y="244" fill="#BDBAB0" font-family="system-ui, sans-serif" font-size="11">Stack · data flow · gaps</text>
+  <rect x="250" y="176" width="186" height="76" fill="#E7E3D7" stroke="#BDB8A9"/>
+  <text x="266" y="198" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">INTERVIEW</text>
+  <text x="266" y="226" fill="#23231F" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Project X-Ray</text>
+  <text x="266" y="244" fill="#65645D" font-family="system-ui, sans-serif" font-size="11">Readiness · weak points</text>
+  <rect x="452" y="176" width="220" height="76" fill="#FBFAF5" stroke="#23231F"/>
+  <text x="468" y="198" fill="#65645D" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">DEFENSE</text>
+  <circle cx="486" cy="225" r="18" fill="none" stroke="#C55738" stroke-width="5"/>
+  <text x="474" y="230" fill="#23231F" font-family="system-ui, sans-serif" font-size="12" font-weight="700">82</text>
+  <text x="516" y="224" fill="#23231F" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Mock interview</text>
+  <text x="516" y="242" fill="#65645D" font-family="system-ui, sans-serif" font-size="11">Tailored questions</text>
 </svg>
